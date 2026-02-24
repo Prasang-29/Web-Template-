@@ -2,7 +2,7 @@ import { FaTwitter, FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa"
 
 export default function Footer() {
   return (
-    <footer className="bg-zinc-950 text-zinc-400 border-t border-zinc-800 ">
+    <footer className="bg-gray-950 text-zinc-400 border-t border-zinc-800 ">
 
       <div className="max-w-6xl mx-auto px-8 pt-16 pb-8">
 
@@ -14,12 +14,12 @@ export default function Footer() {
 
             {/* Logo */}
             <div className="flex items-center gap-3 mb-6">
-              <img src="Nextly logo.png" alt="Logo" className="w-9 h-auto" />
-              <h2 className="text-white text-2xl font-semibold">Nextly</h2>
+              <img src="Nextly logo.png" alt="Logo" className="w-12 h-12" />
+              <h2 className="text-white text-3xl font-semibold">Nextly</h2>
             </div>
 
             {/* Description */}
-            <p className="leading-relaxed  font-semibold  text-zinc-400">
+            <p className="leading-relaxed  font-semibold text-gray-300">
               Nextly is a free landing page & marketing website template
               for startups and indie projects. Its built with Next.js &
               TailwindCSS. And its completely open-source.
@@ -33,11 +33,11 @@ export default function Footer() {
           </div>
 
           {/* Middle Section */}
-          <div className="flex  gap-25 ">
+          <div className="flex  gap-20 ">
 
             <div>
-              <h3 className="text-gray-300 mb-5 text-xl hover:text-white  font-semibold">Product</h3>
-              <ul className="space-y-3  font-semibold tracking-wide  ">
+              <h3 className="text-gray-300 mb-5 text-xl hover:text-white font-bold  px-4">Product</h3>
+              <ul className="space-y-3 font-semibold tracking-wide px-4 text-center  ">
                 <li className="hover:text-white cursor-pointer transition ">Features</li>
                 <li className="hover:text-white cursor-pointer transition">Pricing</li>
                 <li className="hover:text-white cursor-pointer transition">Company</li>
@@ -46,8 +46,8 @@ export default function Footer() {
             </div>
 
             <div>
-              <h3 className="text-gray-300 mb-5 text-lg hover:text-white  font-semibold">Terms</h3>
-              <ul className="space-y-3 font-semibold tracking-wide">
+              <h3 className="text-gray-300 mb-5 text-xl hover:text-white font-bold px-4 ">Terms</h3>
+              <ul className="space-y-3 font-semibold px-4 text-center tracking-wide">
                 <li className="hover:text-white cursor-pointer transition">Privacy</li>
                 <li className="hover:text-white cursor-pointer transition">Legal</li>
               </ul>
@@ -57,8 +57,8 @@ export default function Footer() {
 
           {/* Right Section */}
           <div>
-            <h3 className="text-gray-300 mb-5 text-lg hover:text-white font-semibold">Follow us</h3>
-            <div className="flex gap-5 text-xl">
+            <h3 className="text-gray-300 mb-5 text-xl hover:text-white text-center px-4 font-bold">Follow us</h3>
+            <div className="flex gap-5 px-4 py-2 text-xl">
               <FaTwitter className="hover:text-white cursor-pointer transition" />
               <FaFacebook className="hover:text-white cursor-pointer transition" />
               <FaInstagram className="hover:text-white cursor-pointer transition" />
@@ -69,7 +69,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Section */}
-        <div className="text-center mt-8 ">
+        <div className="text-center mt-8  text-zinc-200">
           Copyright © 2024. Made with ♥ by Web3Templates Illustrations from Glazestock.
         </div>
 
